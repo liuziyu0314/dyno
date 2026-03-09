@@ -1,0 +1,23 @@
+{
+  "hero.label": "Get In Touch",
+  "hero.title": "Let's build something",
+  "hero.titleHighlight": "extraordinary.",
+  "hero.description": "Whether you have a project in mind or just want to explore possibilities, we'd love to hear from you.",
+  "contact.label": "Contact Information",
+  "contact.email": "Email",
+  "contact.emailAddress": "Vincent.tang@dyno-hk.com",
+  "contact.phone": "Phone",
+  "contact.phoneNumber": "+86 21 6888 8888",
+  "offices.label": "Our Offices",
+  "offices.title": "Where to",
+  "offices.titleHighlight": "find us.",
+  "offices.shanghai.city": "Shanghai",
+  "offices.shanghai.address": "Suite 2801, HKRI Taikoo Hui Tower 1, 288 Shimen Yi Road, Jing'an District, Shanghai 200041, China",
+  "offices.hongkong.city": "Hong Kong",
+  "offices.hongkong.address": "Level 18, Two International Finance Centre, 8 Finance Street, Central, Hong Kong",
+  "offices.beijing.city": "Beijing",
+  "offices.beijing.address": "Suite 1205, China World Tower B, 1 Jianguomenwai Avenue, Chaoyang District, Beijing 100004, China",
+  "cta.title": "Ready to start a",
+  "cta.titleHighlight": "conversation?",
+  "cta.description": "Reach out to our team and let's discuss how we can bring your vision to life."
+}

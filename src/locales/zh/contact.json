@@ -1,0 +1,23 @@
+{
+  "hero.label": "联系我们",
+  "hero.title": "让我们共同创造",
+  "hero.titleHighlight": "非凡。",
+  "hero.description": "无论您有项目构想还是只是想探索可能性，我们都期待与您交流。",
+  "contact.label": "联系方式",
+  "contact.email": "电子邮件",
+  "contact.emailAddress": "Vincent.tang@dyno-hk.com",
+  "contact.phone": "电话",
+  "contact.phoneNumber": "+86 21 6888 8888",
+  "offices.label": "我们的办公室",
+  "offices.title": "在哪里",
+  "offices.titleHighlight": "找到我们。",
+  "offices.shanghai.city": "上海",
+  "offices.shanghai.address": "中国上海市静安区石门一路288号 HKRI太古汇一座2801室 邮编200041",
+  "offices.hongkong.city": "香港",
+  "offices.hongkong.address": "香港中环金融街8号 国际金融中心二期18楼",
+  "offices.beijing.city": "北京",
+  "offices.beijing.address": "中国北京市朝阳区建国门外大街1号 国贸大厦B座1205室 邮编100004",
+  "cta.title": "准备好开始",
+  "cta.titleHighlight": "对话了吗？",
+  "cta.description": "联系我们的团队，让我们一起讨论如何将您的愿景变为现实。"
+}

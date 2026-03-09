@@ -1,0 +1,22 @@
+{
+  "hero.pretitle": "新闻与更新",
+  "hero.title": "公司",
+  "hero.titleHighlight": "新闻。",
+  "hero.description": "来自构建未来基础设施团队的最新公告、工程深度解析和行业洞察。",
+  "filter.announcements": "公告",
+  "filter.engineering": "工程",
+  "filter.product": "产品",
+  "filter.culture": "文化",
+  "featured.badge": "最新",
+  "featured.cta": "阅读文章",
+  "category.announcement": "公告",
+  "category.engineering": "工程",
+  "category.product": "产品",
+  "category.culture": "文化",
+  "article.readMore": "了解更多",
+  "empty.message": "该分类暂无文章。请稍后再来查看。",
+  "cta.pretitle": "保持更新",
+  "cta.title": "不再错过",
+  "cta.titleHighlight": "任何更新。",
+  "cta.description": "将最新的 Dyno 新闻、工程洞察和产品更新直接送达您的收件箱。"
+}

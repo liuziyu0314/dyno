@@ -1,0 +1,22 @@
+{
+  "hero.pretitle": "News & Updates",
+  "hero.title": "Company",
+  "hero.titleHighlight": "News.",
+  "hero.description": "The latest announcements, engineering deep dives, and insights from the team building the future of infrastructure.",
+  "filter.announcements": "Announcements",
+  "filter.engineering": "Engineering",
+  "filter.product": "Product",
+  "filter.culture": "Culture",
+  "featured.badge": "Latest",
+  "featured.cta": "Read Article",
+  "category.announcement": "Announcement",
+  "category.engineering": "Engineering",
+  "category.product": "Product",
+  "category.culture": "Culture",
+  "article.readMore": "Read More",
+  "empty.message": "No articles in this category yet. Check back soon.",
+  "cta.pretitle": "Stay Updated",
+  "cta.title": "Never miss",
+  "cta.titleHighlight": "an update.",
+  "cta.description": "Get the latest Dyno news, engineering insights, and product updates delivered straight to your inbox."
+}
